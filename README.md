@@ -127,6 +127,7 @@ Yes. Choose a theme, set custom colors, fonts and card styles, and add animated 
 - YouTube: [youtube.com/@mesher-store](https://youtube.com/@mesher-store)
 - Facebook: [facebook.com/MesherStore](https://www.facebook.com/MesherStore)
 - Substack: [substack.com/@mesherstore](https://substack.com/@mesherstore)
+- Telegram: [t.me/mesherstore](https://t.me/mesherstore)
 - Website: [mesherstore.github.io](https://mesherstore.github.io/)
 
 ## Find Mesher on
